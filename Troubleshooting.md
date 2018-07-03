@@ -9,4 +9,4 @@ Due to the way Domino deals with case sensitivity on Linux, it's possible that L
 
 ## Jar Dependencies From jvm/lib/ext
 
-If your app expects that some Jars will be deployed to jvm/lib/ext and not included in a dependent plugin or in the NSF, currently the best way to handle that is to also deploy those jars to the compilation server. This is slated to be remedied in https://github.com/OpenNTF/org.openntf.nsfodp/issues/54
+If your app expects that some Jars will be deployed to jvm/lib/ext and not included in a dependent plugin or in the NSF, currently the best way to handle that is to also deploy those jars to the compilation server. This is slated to be remedied in Issue #54.
