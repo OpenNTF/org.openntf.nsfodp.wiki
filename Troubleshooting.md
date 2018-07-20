@@ -21,6 +21,8 @@ In this case, the server is using a Let's Encrypt certificate and Maven was runn
 
 ## Unexpected Connection Close in Maven
 
+`Exception while compiling the NSF: Premature end of chunk coded message body: closing chunk expected`
+
 This occurs particularly if you have a reverse proxy in front of Domino: because compilation may take a long time, reverse proxies may need to have their timeouts bumped up to prevent prematurely cutting off the client. For nginx, that can be accomplished with this:
 
 ```
